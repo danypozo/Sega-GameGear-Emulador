@@ -1,0 +1,6 @@
+{
+  "name": "Game Gear",
+  "description": "Emulador avanzado de Sega Game Gear con soporte para ROMs, controles táctiles y Bluetooth personalizables, guardado por rutas independientes, copias de seguridad locales y sincronización en la nube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
